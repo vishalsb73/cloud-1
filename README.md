@@ -1,6 +1,6 @@
 # EX NO : 01 Cloud account set up and services
-# Name : Chidroop M J
-# Reg no: 212225240029
+# Name : VISHAL S B
+# Reg no: 212225220121
 ## Aim:
 To create an cloud account in AWS and to explore all of its services.
 
